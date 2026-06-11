@@ -1,0 +1,7 @@
+num1=input("enter the first number")
+num2=input("enter the second number")
+print(type(num1),"type of number before typecasting")
+print(type(num1),"type of number before typecasting")
+num1=int(num1)
+num2=int(num2)
+print(num1*num2,"this is the multiplication of the two numbers")

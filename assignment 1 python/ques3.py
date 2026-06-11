@@ -1,0 +1,16 @@
+l1=[13,4,3,5,3,4,224,5,3,33,6,8,6543,234]
+l1.append("pratibha pandey")
+print(l1)
+l1.insert(0,"Hello python")
+print(l1)
+l1.remove(224)
+print(l1)
+print(l1[7],"seventh index")
+l1.pop(7)
+print(l1)
+print(l1[::-1],"this is reverse of list")
+l2=[23,2,3,2,3,2,356,6543,34567,765432,23]
+l2.sort()
+print(l2)
+print(len(l2),"this is the lenght of list")
+print(l2.count(2),"this the count of 2 ")

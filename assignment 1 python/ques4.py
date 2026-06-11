@@ -1,0 +1,13 @@
+tup=("bio","english","maths","sst","gk")
+print(tup[0],"this is the first element of tuple")
+print(tup[-1],"this is the last element of tuple")
+print(len(tup),"this is the length of the tuple")
+print(tup[0:3])
+tup2=(22,3,67,99)
+a,b,c,d=tup2
+print(a+b+c+d,"sum of numerical values")
+l1=list(tup2)
+l1.sort()
+print(l1)
+print(l1[0],"lowest element")
+print(l1[-1],"highest element")
